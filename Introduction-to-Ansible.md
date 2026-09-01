@@ -23,5 +23,4 @@ Idempotence and predictability, when the system is in the state your playbook de
 
 This is the concept of Ansible, you should understand:
 
-https://docs.ansible.com/projects/ansible/latest/getting_started/basic_concepts.html
 
