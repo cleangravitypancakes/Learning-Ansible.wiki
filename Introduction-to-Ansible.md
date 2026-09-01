@@ -21,6 +21,5 @@ Scalability and flexibility, esily and quickly scale the systems you automate th
 
 Idempotence and predictability, when the system is in the state your playbook describes, Ansible does not change anything, even if the playbook runs multiple times.
 
-This is the concept of Ansible, you should understand:
-
+Source: https://docs.ansible.com/projects/ansible/latest/getting_started/introduction.html
 
