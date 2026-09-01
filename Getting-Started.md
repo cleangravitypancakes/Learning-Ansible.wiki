@@ -15,4 +15,7 @@ controls.
 
 <img width="597" height="534" alt="image" src="https://github.com/user-attachments/assets/7290f711-b090-4ce4-8b90-71403144baed" />
 
+This is the concept of Ansible, you should understand:
+https://docs.ansible.com/projects/ansible/latest/getting_started/basic_concepts.html
+
 Source: https://docs.ansible.com/projects/ansible/latest/getting_started/index.html
