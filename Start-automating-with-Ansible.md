@@ -17,6 +17,7 @@ For the inventory you have to create the inventory.ini file in the same director
 Add a group (like myhosts) to the file and specify the IP address or FQDN to put hosts into that specific group.
 
 Example:
+
 <img width="144" height="136" alt="image" src="https://github.com/user-attachments/assets/ec00c94c-fb92-4b02-ba3d-fcc19e9ce486" />
 
 Verify your Inventory with:
