@@ -2,7 +2,7 @@ The installation of Ansible is simple:
 apt install ansible
 
 After that it is recommended making a new directory for the Ansible Playbooks and Inventory:
-mkdir ansible_quickstart && cd ansible_quickstart
+`mkdir ansible_quickstart && cd ansible_quickstart`
 
 ## Building an inventory
 
@@ -17,18 +17,18 @@ For the inventory you have to create the inventory.ini file in the same director
 Add a group (like myhosts) to the file and specify the IP address or FQDN to put hosts into that specific group.
 
 Example:
-[myhosts]
-192.0.2.50
-192.0.2.51
-192.0.2.52
+`[myhosts]`
+`192.0.2.50`
+`192.0.2.51`
+`192.0.2.52`
 
 Verify your Inventory with:
 
-ansible-inventory -i inventory.ini --list
+`ansible-inventory -i inventory.ini --list`
 
 Ping the group (myhosts) in the inventory with:
 
-ansible myhosts -m ping -i inventory.ini
+`ansible myhosts -m ping -i inventory.ini`
 
 
 Inventory can be either in .yaml or .ini
