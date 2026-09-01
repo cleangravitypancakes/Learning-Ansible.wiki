@@ -17,10 +17,10 @@ For the inventory you have to create the inventory.ini file in the same director
 Add a group (like myhosts) to the file and specify the IP address or FQDN to put hosts into that specific group.
 
 Example:
-`[myhosts] \n
- 192.0.2.50 \n
- 192.0.2.51 \n
- 192.0.2.52`
+`[myhosts]
+192.0.2.50
+192.0.2.51
+192.0.2.52`
 
 Verify your Inventory with:
 
