@@ -17,10 +17,7 @@ For the inventory you have to create the inventory.ini file in the same director
 Add a group (like myhosts) to the file and specify the IP address or FQDN to put hosts into that specific group.
 
 Example:
-`[myhosts]
-192.0.2.50
-192.0.2.51
-192.0.2.52`
+<img width="144" height="136" alt="image" src="https://github.com/user-attachments/assets/ec00c94c-fb92-4b02-ba3d-fcc19e9ce486" />
 
 Verify your Inventory with:
 
@@ -39,48 +36,13 @@ This is just about the same, its just more about preference.
 
 Examples:
 
-`# inventory/hosts.ini
-[webservers]
-web01.example.com
-web02.example.com
-
-[databases]
-db01.example.com ansible_host=192.0.2.31
-db02.example.com ansible_host=192.0.2.32
-
-[cache]
-cache01.example.com
-
-[production:children]
-webservers
-databases
-
-[production:vars]
-ntp_server=ntp.example.com
-environment_name=production`
+<img width="564" height="630" alt="image" src="https://github.com/user-attachments/assets/9c3c4280-bf44-4b12-94bc-7345ca572113" />
 
 
-`# inventory/hosts.yml
-all:
-  children:
-    cache:
-      hosts:
-        cache01.example.com:
-    production:
-      children:
-        webservers:
-          hosts:
-            web01.example.com:
-            web02.example.com:
-        databases:
-          hosts:
-            db01.example.com:
-              ansible_host: 192.0.2.31
-            db02.example.com:
-              ansible_host: 192.0.2.32
-      vars:
-        ntp_server: ntp.example.com
-        environment_name: production`
+
+<img width="524" height="696" alt="image" src="https://github.com/user-attachments/assets/582ffb27-b18e-4d22-b6e8-17e66e2435d7" />
+
+Source:https://runbook.academy/courses/ansible/lessons/ansible-inventory-ini-and-yaml/
 
 ### Tips for an Inventory
 * Group Names are unique and case sensitive
@@ -98,19 +60,12 @@ Group hosts by stage, for example: development, test, staging, production.
 
 
 * Create one Metagroup that organized multiple groups in your inventory, (kinda like .yaml but much more readable and clean in .ini lol)
+<img width="213" height="68" alt="image" src="https://github.com/user-attachments/assets/a3201906-4036-45cb-a0a9-79ba76bf4eda" />
 
 * Crate Varbiables for the Nodes for it not to look like a math problem and make it simpler:
 
-Example:
-`webservers:
-  hosts:
-    webserver01:
-      ansible_host: 192.0.2.140
-      http_port: 80
-    webserver02:
-      ansible_host: 192.0.2.150
-      http_port: 443`
+<img width="351" height="221" alt="image" src="https://github.com/user-attachments/assets/5ff4a7a7-7126-434d-bd7b-0e849a63f90e" />
 
 
-This is just some basic Stuff, for more tips and informations go to the ansible documentation:
+This is just some basic Stuff, for more tips and informations go to the ansible documentation, this is also the source of this documentation:
 https://docs.ansible.com/projects/ansible/latest/getting_started/get_started_inventory.html
